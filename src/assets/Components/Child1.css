@@ -1,0 +1,17 @@
+.bigbox {
+  display: flex;              /* makes items appear in a row */
+  flex-direction: row;        
+  justify-content: center;    
+   align-items: flex-start; 
+  gap: 20px;                
+  flex-wrap: wrap;          
+}
+
+.bigbox > div {
+  flex: 1;                    /* makes all boxes equal width */
+  max-width: 300px;           /* optional — control size */
+}
+img{
+  height: 300px;
+  width: 300px;
+}
